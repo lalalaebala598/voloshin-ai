@@ -1,0 +1,2 @@
+redis>=5.0,<7.0
+clickhouse-connect>=0.7,<1.0
