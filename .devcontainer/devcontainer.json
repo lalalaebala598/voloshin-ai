@@ -1,0 +1,16 @@
+{
+  "name": "Voloshin AI - Docker-enabled Codespace",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "enableNonRootDocker": true,
+      "moby": true
+    }
+  },
+  "forwardPorts": [6379, 5540, 8123, 9000],
+  "portsAttributes": {
+    "5540": { "label": "Redis Insight", "onAutoForward": "openBrowser" },
+    "8123": { "label": "ClickHouse HTTP", "onAutoForward": "silent" }
+  }
+}
