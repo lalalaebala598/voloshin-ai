@@ -1,0 +1,12 @@
+{
+  "name": "Practice 13 - Redis and ClickHouse",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "redis",
+  "workspaceFolder": "/workspaces/voloshin-ai/practice-13-redis-clickhouse",
+  "forwardPorts": [6379, 5540, 8123, 9000],
+  "portsAttributes": {
+    "5540": { "label": "Redis Insight", "onAutoForward": "openBrowser" },
+    "8123": { "label": "ClickHouse HTTP", "onAutoForward": "silent" }
+  },
+  "postCreateCommand": "python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt"
+}
